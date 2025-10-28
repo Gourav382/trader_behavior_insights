@@ -1,0 +1,23 @@
+Subject: Junior Data Scientist – Trader Behavior Insights
+
+To: saami@bajarangs.com; nagasai@bajarangs.com; chetan@bajarangs.com
+Cc: sonika@primetrade.ai
+
+Hello Team,
+
+Please find my completed assignment for the Trader Behavior Insights analysis attached and/or linked below (GitHub/portfolio). The project explores how Bitcoin market sentiment (Fear & Greed) relates to trader performance on Hyperliquid. I’ve included reproducible code, a Jupyter notebook, an HTML report with figures, and documentation.
+
+Highlights:
+- Cleaned and validated trade data; mapped each trade to a daily sentiment regime
+- Analyzed win-rate and PnL distributions by regime, side (long/short), symbol, and leverage
+- Ran statistical significance tests and a lightweight predictive baseline
+- Summarized actionable insights to inform risk management and strategy selection
+
+Repo/Portfolio Link: <add your GitHub/portfolio URL>
+Zipped Deliverable: <attach the provided ZIP>
+
+I’d be excited to discuss my approach and findings in more detail. Thanks for your time and consideration.
+
+Best regards,
+<Your Name>
+<Phone> | <LinkedIn> | <Location>
