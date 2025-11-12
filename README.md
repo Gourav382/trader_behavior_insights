@@ -81,23 +81,5 @@ Download both files from the provided links and **export as CSV** if needed:
 - The Fear/Greed index is mapped by **calendar date**; if multiple per day, the latest is used.
 - Closed PnL sign conventions are preserved; casting errors are coerced and logged.
 
-## 📬 Apply
-
-Use the **email template** at `docs/email_draft.txt` and attach either the GitHub repo link or a zipped export of this folder.
-
-**Subject**: `Junior Data Scientist – Trader Behavior Insights`
-
-Recipients: `saami@bajarangs.com, nagasai@bajarangs.com, chetan@bajarangs.com`  
-CC: `sonika@primetrade.ai`
-
----
-
-## 🧷 Notes
-
-- Add more price context and market structure data later for richer features (e.g., BTC daily returns).
-- Extend to per-account cohorts and persistence of behavior across regimes.
-- Consider cross-validation and calibration plots for classification stability.
-
----
 
 © 2025 — MIT License
